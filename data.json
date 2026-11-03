@@ -50,7 +50,7 @@
       "featured": 1,
       "order": -1,
       "desc": "yourNode is a next-generation serverless platform that enables secure, real-time access to your computer from anywhere in the world. It allows you to read, create, edit, move, and manage files and folders live over the internet while your computer remains online and connected. All communication is end-to-end encrypted, ensuring that data is transferred securely without relying on third-party storage or permanently storing your files on remote servers. Designed for speed, privacy, and reliability, yourNode provides seamless remote file management with direct, encrypted communication between your devices.",
-      "tech": ["Java","Rust", "Distributed Systems", "Concurrency", "Storage Systems", "Computer Networks", "High-Performance Computing", "Database Management Systems"]
+      "tech": ["Rust", "Distributed Systems", "Concurrency", "Storage Systems", "Computer Networks", "High-Performance Computing", "Database Management Systems"]
     },
     {
       "title": "Next-Gen Operating System",
