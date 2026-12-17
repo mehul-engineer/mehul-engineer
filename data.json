@@ -53,14 +53,6 @@
       "tech": ["Rust", "Distributed Systems", "Concurrency", "Storage Systems", "Computer Networks", "High-Performance Computing", "Database Management Systems"]
     },
     {
-      "title": "Next-Gen Operating System",
-      "status": "in-progress",
-      "order": 2,
-      "desc": "I founded and am spearheading a long-term, open-source initiative to architect and build a custom, secure-by-design operating system from scratch. As the lead systems engineer, I design the core kernel internals, preemptive thread scheduling, and low-level memory management for high-performance, bare-metal execution. Beyond core development, I drive the project's long-term research vision, focusing on next-generation computing concepts like hardware-agnostic portability and AI-assisted resource allocation.",
-      "tech": ["Rust", "Assembly", "Kernel Architecture", "Systems Design"],
-      "link": "https://os.evolves.cc"
-    },
-    {
       "title": "BBRES-RNG: Scheduler-Based Entropy Engine",
       "status": "completed",
       "order": 4,
