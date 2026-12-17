@@ -13,8 +13,8 @@
   "hero": {
     "role": "Systems Engineer & Researcher",
     "name": "Mehul Singh.",
-    "upper_text": "AI & SYSTEMS",
-    "profession": "ENGINEER.",
+    "upper_text": "",
+    "profession": "ENGINEER & Researcher.",
     "description": "I build systems from first principles. My work spans <strong>computational architectures, systems engineering, and high-performance computing</strong>."
   },
   "evolves": {
