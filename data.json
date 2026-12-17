@@ -14,16 +14,16 @@
     "role": "Engineer & Researcher",
     "name": "Mehul Singh.",
     "upper_text": "",
-    "profession": "ENGINEER & Researcher.",
+    "profession": "Engineer & Researcher.",
     "description": "I build systems from first principles. My work spans <strong>computational architectures, systems engineering, and high-performance computing</strong>."
   },
   "evolves": {
-    "title": "Research Sandbox (evolves.cc)",
-    "description": "A private, stealth-phase laboratory advancing the frontiers of computational physics, artificial intelligence, and algorithmic engineering.",
+    "title": "Research Sandbox -evolves.cc",
+    "description": "A laboratory advancing the frontiers of computational physics, artificial intelligence, and algorithmic engineering.",
     "url": "https://evolves.cc"
   },
   "about": {
-    "text": "I am a systems researcher and engineer driven by a fundamental need to understand how things work at their core. Rather than assembling off-the-shelf components, I deconstruct problems to their base assumptions, focusing on structural elegance, mathematical correctness, and computational efficiency. My cross-domain approach bridges physical system behavior with software architecture, allowing me to conceptualize and build robust systems characterized by deep analytical maturity and rigorous validation.",
+    "text": "I am an engineer & researcher driven by a fundamental need to understand how things work at their core. Rather than assembling off-the-shelf components, I deconstruct problems to their base assumptions, focusing on structural elegance, mathematical correctness, and computational efficiency. My cross-domain approach bridges physical system behavior with software architecture, allowing me to conceptualize and build robust systems characterized by deep analytical maturity and rigorous validation.",
     "stats": [
       { "title": "AI & Systems", "subtitle": "Research & Arch" },
       {
