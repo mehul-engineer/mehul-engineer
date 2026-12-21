@@ -15,15 +15,15 @@
     "name": "Mehul Singh.",
     "upper_text": "",
     "profession": "Engineer & Researcher.",
-    "description": "I build systems from first principles. My work spans <strong>computational physics, computational architectures, systems engineering, and high-performance computing</strong>."
+    "description": "I build systems from first principles. My work spans <strong>computational physics and architectures, systems engineering, and high-performance computing</strong>."
   },
   "evolves": {
-    "title": "Research Sandbox - evolves.cc",
-    "description": "A laboratory advancing the frontiers of computational physics, artificial intelligence, and algorithmic engineering.",
+    "title": "Research Sandbox — evolves.cc",
+    "description": "A research lab for work in computational physics, artificial intelligence, and algorithmic engineering.",
     "url": "https://evolves.cc"
   },
   "about": {
-    "text": "I am an engineer & researcher driven by a fundamental need to understand how things work at their core. Rather than assembling off-the-shelf components, I deconstruct problems to their base assumptions, focusing on structural elegance, mathematical correctness, and computational efficiency. My cross-domain approach bridges physical system behavior with software architecture, allowing me to conceptualize and build robust systems characterized by deep analytical maturity and rigorous validation.",
+    "text": "I am an engineer and researcher driven by a need to understand how things work at their core. Rather than assembling off-the-shelf components, I break problems down to their base assumptions, focusing on structural elegance, mathematical correctness, and computational efficiency. My cross-domain approach connects physical system behavior with software architecture, which helps me design and build robust, rigorously validated systems.",
     "stats": [
       { "title": "AI & Systems", "subtitle": "Research & Arch" },
       {
@@ -49,7 +49,7 @@
       "status": "in-progress",
       "featured": 1,
       "order": -1,
-      "desc": "yourNode is a next-generation serverless platform that enables secure, real-time access to your computer from anywhere in the world. It allows you to read, create, edit, move, and manage files and folders live over the internet while your computer remains online and connected. All communication is end-to-end encrypted, ensuring that data is transferred securely without relying on third-party storage or permanently storing your files on remote servers. Designed for speed, privacy, and reliability, yourNode provides seamless remote file management with direct, encrypted communication between your devices.",
+      "desc": "yourNode is a serverless platform for secure, real-time access to your computer from anywhere in the world. It lets you read, create, edit, move, and manage files and folders live over the internet while your computer is online. All communication is end-to-end encrypted, so data is transferred securely without relying on third-party storage or storing your files permanently on remote servers. Designed for speed, privacy, and reliability, yourNode provides remote file management through direct, encrypted communication between your devices.",
       "tech": ["Rust", "Distributed Systems", "Concurrency", "Storage Systems", "Computer Networks", "High-Performance Computing", "Database Management Systems"]
     },
     {
@@ -57,53 +57,53 @@
       "status": "completed",
       "order": 4,
       "featured": 2,
-      "desc": "I architected a scheduler-based entropy engine that utilizes OS thread-scheduling nondeterminism to produce high-quality entropy for PRNG/CSPRNG seeding. The system supports 32x32 concurrent thread-segment execution and features modular entropy collection, bit mixing, and bounded random number generation. It achieved a near-perfect 7.999952/8.0 Shannon entropy and demonstrated exceptional statistical robustness against NIST SP 800-22 and adversarial machine learning attacks.",
+      "desc": "I designed a scheduler-based entropy engine that uses OS thread-scheduling nondeterminism to produce high-quality entropy for PRNG/CSPRNG seeding. Its 32×32 thread-segment layout has a theoretical ceiling of 1,024 concurrent worker threads, and an input filter caps the worker count at 1,000. The system also features modular entropy collection, bit mixing, and bounded random number generation. It reached a Shannon entropy of 7.999952 out of 8.0 bits per byte and performed strongly in NIST SP 800-22 testing and against adversarial machine-learning attacks.",
       "tech": ["Java", "Concurrency", "Entropy", "NIST SP 800-22"],
       "link": "https://mehul.engineer/articles/article.html?id=sys-eng%2F001"
     },
     {
       "title": "Zero-Copy Segmented Commit Log",
       "status": "completed",
-      "desc": "I engineered a high-throughput segmented commit log designed for concurrent appends, crash recovery, and persistent storage. By minimizing synchronization overhead, the system achieved a processing rate of over 4.39 million messages per second across four concurrent producer threads. I also implemented scalable segment lifecycle management, ensuring automatic creation, rollover, and recovery for a production-ready storage solution.",
+      "desc": "I engineered a high-throughput segmented commit log designed for concurrent appends, crash recovery, and persistent storage. By minimizing synchronization overhead, the system processed over 4.39 million messages per second across four concurrent producer threads. I also implemented segment lifecycle management that handles segment creation, rollover, and recovery automatically.",
       "tech": ["Java", "NIO", "Concurrency", "Storage Systems"],
       "link": "https://github.com/mehul-engineer/Zero-Copy-Segmented-Commit-Log.git"
     },
     {
       "title": "Archiver",
       "status": "completed",
-      "desc": "I architected a custom binary archive format featuring recursive directory packaging, metadata preservation, and CRC32 integrity verification. To optimize performance, I engineered a streaming archive engine that enables the scalable, memory-efficient processing of large files and nested directories. Furthermore, I developed a pluggable compression framework utilizing the Strategy Pattern to seamlessly integrate Huffman and LZW compression algorithms.",
+      "desc": "I architected a custom binary archive format with recursive directory packaging, metadata preservation, and CRC32 integrity verification. To optimize performance, I built a streaming archive engine that enables scalable, memory-efficient processing of large files and nested directories. I also developed a pluggable compression framework that uses the Strategy pattern to integrate Huffman and LZW compression algorithms.",
       "tech": ["Algorithm Design", "Java", "Compression Algorithms"],
       "link": "https://github.com/mehul-engineer/archiver.git"
     },
     {
-      "title": "MEDMSII: A character Encoding/Decoding Tool",
+      "title": "MEMSII: A Character Encoding/Decoding Tool",
       "status": "completed",
-      "desc": "Built a lightweight text obfuscation tool in Java that maps characters to custom binary codes, injects randomized noise bits, and applies a bitwise complement for scrambling, paired with a decoder that exactly reverses each step. A hands-on exploration of binary representation and building invertible algorithms.",
+      "desc": "I built a lightweight text obfuscation tool in Java that maps characters to custom binary codes, injects randomized noise bits, and applies a bitwise complement for scrambling. A paired decoder reverses each step exactly. The project is a hands-on exploration of binary representation and invertible algorithms.",
       "tech": ["Java", "Data Structures", "Bitwise Operations", "Binary Encoding", "String Manipulation", "Algorithm Design", "Object-Oriented Programming"],
       "link": "https://mehul.engineer/articles/article.html?id=de%2F001"
     },
     {
       "title": "Vointhez",
       "status": "proposal",
-      "desc": "Authored a whitepaper proposing a new phonetic segmentation method for text-to-speech: splitting words into two-character pronunciation units via exhaustive lookup tables (676 letter-pair combinations, plus numeral and symbol libraries).",
+      "desc": "I authored a whitepaper proposing a new phonetic segmentation method for text-to-speech: splitting words into two-character pronunciation units via exhaustive lookup tables (676 letter-pair combinations, plus numeral and symbol libraries).",
       "tech": ["Natural Language Processing (NLP)", "Algorithm Design", "Speech Synthesis Concepts"],
       "link": "https://mehul.engineer/articles/article.html?id=nlp%2F001"
     }
   ],
   "experience": [
     {
-      "date": "May 2026 - June 2026",
+      "date": "May 2026 – June 2026",
       "role": "Research Intern",
-      "org": "TEXMiN(TTRP) Foundation, IIT(ISM) Dhanbad",
+      "org": "TEXMiN (TTRP) Foundation, IIT (ISM) Dhanbad",
       "featured": 3,
-      "desc": "Built a domain-specific tokenizer for mining and geological text as part of applied NLP research. Optimized tokenization algorithms to handle technical vocabulary heavily underrepresented in standard text corpora.",
+      "desc": "Built a domain-specific tokenizer for mining and geological text as part of applied NLP research. Optimized tokenization algorithms to handle technical vocabulary that is heavily underrepresented in standard text corpora.",
       "link": "https://workdrive.zohoexternal.in/file/1x2642e03f13414404f539954bd93981f0f57"
     },
     {
-      "date": "2024 - Present",
+      "date": "2024 – Present",
       "role": "B.Tech, Computer Science & Engineering",
       "org": "Manipal University Jaipur",
-      "desc": "Undergraduate studies with a heavy independent research focus on AI systems, NLP, and computational foundations. Recognized among the top tier for research potential and analytical execution. Dean's List 2024, Student Excellence Award 2025."
+      "desc": "Undergraduate studies with a strong focus on independent research in AI systems, NLP, and computational foundations. Recognized by faculty for strong research potential and analytical ability. Dean's List 2024; Student Excellence Award 2025."
     }
   ],
   "certifications": [
@@ -147,7 +147,7 @@
     },
     {
       "name": "Mathematics for Machine Learning and Data Science",
-      "issuer": "DeepLearning.ai",
+      "issuer": "DeepLearning.AI",
       "seal": "DeepLearning.ai",
       "order": 4,
       "year": "October 2026",
@@ -246,7 +246,7 @@
       "list": ["End-to-End Encryption", "Cryptography", "Authentication & Authorization", "Secure Communication Protocols"]
     },
     {
-      "category": "AI Frameworks & Libraries",
+      "category": "Frameworks & Libraries",
       "list": ["PyTorch","NumPy","Pandas","Scikit-learn","Django","CUDA"]
     },
     {
